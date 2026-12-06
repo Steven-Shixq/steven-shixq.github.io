@@ -1,0 +1,6 @@
+/* 侧边栏「分类」：子分类始终展开显示（还原 Butterfly 3.x 的样子；5.x 默认把子分类折叠隐藏） */
+#aside-content .card-categories .card-category-list.child {
+  max-height: none;
+  opacity: 1;
+  visibility: visible;
+}
